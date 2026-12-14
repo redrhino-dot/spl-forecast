@@ -3,27 +3,27 @@
     "home": "Motherwell",
     "away": "Dundee FC",
     "commenceTime": "2026-12-19T15:00:00Z",
-    "homeOdds": 1.73,
-    "drawOdds": 3.81,
-    "awayOdds": 4.17,
+    "homeOdds": 1.75,
+    "drawOdds": 3.76,
+    "awayOdds": 4.14,
     "bookmaker": "Average (17 books)"
   },
   {
     "home": "Dundee United",
     "away": "Kilmarnock",
     "commenceTime": "2026-12-19T15:00:00Z",
-    "homeOdds": 1.77,
-    "drawOdds": 4.13,
-    "awayOdds": 3.64,
+    "homeOdds": 1.81,
+    "drawOdds": 4,
+    "awayOdds": 3.55,
     "bookmaker": "Average (17 books)"
   },
   {
     "home": "St Mirren",
     "away": "Falkirk F.C.",
     "commenceTime": "2026-12-19T15:00:00Z",
-    "homeOdds": 2.3,
-    "drawOdds": 3.4,
-    "awayOdds": 2.84,
+    "homeOdds": 2.24,
+    "drawOdds": 3.44,
+    "awayOdds": 2.93,
     "bookmaker": "Average (17 books)"
   },
   {
@@ -32,25 +32,25 @@
     "commenceTime": "2026-12-19T15:00:00Z",
     "homeOdds": 1.72,
     "drawOdds": 3.79,
-    "awayOdds": 4.28,
+    "awayOdds": 4.29,
     "bookmaker": "Average (17 books)"
   },
   {
     "home": "Aberdeen",
     "away": "Celtic",
     "commenceTime": "2026-12-20T12:00:00Z",
-    "homeOdds": 5.62,
-    "drawOdds": 4.65,
-    "awayOdds": 1.45,
+    "homeOdds": 5.58,
+    "drawOdds": 4.63,
+    "awayOdds": 1.46,
     "bookmaker": "Average (17 books)"
   },
   {
     "home": "Rangers",
     "away": "Hearts",
     "commenceTime": "2026-12-20T14:30:00Z",
-    "homeOdds": 1.47,
-    "drawOdds": 4.4,
-    "awayOdds": 5.23,
+    "homeOdds": 1.48,
+    "drawOdds": 4.48,
+    "awayOdds": 5.58,
     "bookmaker": "Average (17 books)"
   }
 ]
