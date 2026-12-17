@@ -5,16 +5,16 @@
     "commenceTime": "2026-12-19T15:00:00Z",
     "homeOdds": 1.78,
     "drawOdds": 3.68,
-    "awayOdds": 3.98,
+    "awayOdds": 3.99,
     "bookmaker": "Average (20 books)"
   },
   {
     "home": "Dundee United",
     "away": "Kilmarnock",
     "commenceTime": "2026-12-19T15:00:00Z",
-    "homeOdds": 1.84,
-    "drawOdds": 4,
-    "awayOdds": 3.44,
+    "homeOdds": 1.85,
+    "drawOdds": 3.97,
+    "awayOdds": 3.4,
     "bookmaker": "Average (20 books)"
   },
   {
@@ -22,15 +22,15 @@
     "away": "Falkirk F.C.",
     "commenceTime": "2026-12-19T15:00:00Z",
     "homeOdds": 2.19,
-    "drawOdds": 3.43,
-    "awayOdds": 2.99,
+    "drawOdds": 3.44,
+    "awayOdds": 2.98,
     "bookmaker": "Average (20 books)"
   },
   {
     "home": "Hibernian",
     "away": "St Johnstone",
     "commenceTime": "2026-12-19T15:00:00Z",
-    "homeOdds": 1.73,
+    "homeOdds": 1.74,
     "drawOdds": 3.76,
     "awayOdds": 4.19,
     "bookmaker": "Average (20 books)"
@@ -39,8 +39,8 @@
     "home": "Aberdeen",
     "away": "Celtic",
     "commenceTime": "2026-12-20T12:00:00Z",
-    "homeOdds": 5.55,
-    "drawOdds": 4.62,
+    "homeOdds": 5.56,
+    "drawOdds": 4.63,
     "awayOdds": 1.45,
     "bookmaker": "Average (19 books)"
   },
@@ -48,9 +48,36 @@
     "home": "Rangers",
     "away": "Hearts",
     "commenceTime": "2026-12-20T14:30:00Z",
-    "homeOdds": 1.51,
-    "drawOdds": 4.38,
-    "awayOdds": 5.22,
+    "homeOdds": 1.5,
+    "drawOdds": 4.39,
+    "awayOdds": 5.23,
     "bookmaker": "Average (19 books)"
+  },
+  {
+    "home": "St Johnstone",
+    "away": "Aberdeen",
+    "commenceTime": "2026-12-26T15:00:00Z",
+    "homeOdds": 2.14,
+    "drawOdds": 3.3,
+    "awayOdds": 2.48,
+    "bookmaker": "Average (11 books)"
+  },
+  {
+    "home": "Dundee FC",
+    "away": "St Mirren",
+    "commenceTime": "2026-12-26T15:00:00Z",
+    "homeOdds": 2.11,
+    "drawOdds": 3.31,
+    "awayOdds": 2.53,
+    "bookmaker": "Average (11 books)"
+  },
+  {
+    "home": "Falkirk F.C.",
+    "away": "Dundee United",
+    "commenceTime": "2026-12-26T15:00:00Z",
+    "homeOdds": 2.48,
+    "drawOdds": 3.31,
+    "awayOdds": 2.14,
+    "bookmaker": "Average (11 books)"
   }
 ]
